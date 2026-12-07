@@ -1,0 +1,679 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<WebUIModel csempeMod="MENU" id="K108" info="Adatszolgáltatás az MRP (Munkavállalói Résztulajdonosi Program) szervezet résztvevőjének a tagi részesedés bevonása következtében átadott részvényekről, illetve a KMRP (különleges MRP) szervezet résztvevőjének, KMRP keretében létesített vagyonkezelő alapítvány kedvezményezettjének átadott értékpapírokról" mainDocumentId="K108A" major="6" minor="0" mukodesiMod="NORMAL" name="K108 kötegelt nyomtatvány" templateType="multi" tipus="ADATSZOLGALTATAS" webDefaultLength="4" webInfo="Adatszolgáltatás az MRP (Munkavállalói Résztulajdonosi Program) szervezet résztvevőjének a tagi részesedés bevonása következtében átadott részvényekről, illetve a KMRP (Különleges Munkavállalói Résztulajdonosi Program) szervezet résztvevőjének, KMRP keretében létesített vagyonkezelő alapítvány kedvezményezettjének átadott értékpapírokról" webName="K108" webOnell="false">
+    <Form id="K108A" name="K108A" webDefaultLength="4" webInfo="Adatszolgáltatás az MRP (Munkavállalói Résztulajdonosi Program) szervezet résztvevőjének a tagi részesedés bevonása következtében átadott részvényekről, illetve a KMRP (Különleges Munkavállalói Résztulajdonosi Program) szervezet résztvevőjének, KMRP keretében létesített vagyonkezelő alapítvány kedvezményezettjének átadott értékpapírokról" webName="K108A">
+        <Assistants>
+            <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
+            <TileAssistants/>
+        </Assistants>
+        <Attachements>
+            <ATCSIZES size="0MB" sum_size="0MB" rsize="2147483647" rsum_size="2147483647"/>
+        </Attachements>
+        <FieldGroup defaultGroup="true" index="0" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="K108A_G_120002.html" fgroupType="NORMAL" id="120002" name="Adatszolgáltató adatai" wId="FG1">
+            <Fid>0A0001C001A</Fid>
+            <Fid>0A0001C003A</Fid>
+            <Fid>0A0001C004A</Fid>
+            <Layout type="GROUP" wId="FG1_G1">
+                <Layout type="INLINE" wId="FG1_G1_I1">
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG1_G1_I1_IG1">
+                        <Field id="0A0001C001A" label="Adószám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adoszam" webLength="4" wId="FG1_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG1_G1_I1_IG2">
+                        <Field id="0A0001C003A" label="Jogelőd adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="jogelod_adoszam" webLength="4" wId="FG1_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout grid="12" longLabel="false" type="VERTICAL" wId="FG1_V2">
+                <Field id="0A0001C004A" label="Név" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="nev" webLength="12" wId="FG1_V2_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="true" index="1" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="K108A_G_120005.html" fgroupType="NORMAL" id="120005" name="Ügyintéző adatai" wId="FG2">
+            <Fid>0A0001C023A</Fid>
+            <Fid>0A0001C024A</Fid>
+            <Layout type="GROUP" wId="FG2_G1">
+                <Layout type="INLINE" wId="FG2_G1_I1">
+                    <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG2_G1_I1_IG1">
+                        <Field id="0A0001C023A" label="Név" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="ugyintezo_neve" webLength="8" wId="FG2_G1_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G1_I1_IG2">
+                        <Field id="0A0001C024A" label="Telefonszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="ugyintezo_telefonszama" webLength="4" wId="FG2_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="2" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="K108A_G_120006.html" fgroupType="NORMAL" id="120006" name="Adatszolgáltatás jellemzői" wId="FG3">
+            <Fid>0A0001D001A</Fid>
+            <Fid>0A0001D003A</Fid>
+            <Fid>0A0001D002A</Fid>
+            <Fid>0A0001C002A</Fid>
+            <Fid>0A0001D00500A</Fid>
+            <Fid>0A0001D004A</Fid>
+            <Layout type="GROUP" wId="FG3_G1">
+                <Layout type="INLINE" wId="FG3_G1_I1">
+                    <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG3_G1_I1_IGH1">
+                        <Field id="0A0001D001A" label="Éve" labelGrid="1" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adatszolg_eve" webLength="2" wId="FG3_G1_I1_IGH1_F1" calculated="false" default="false" irids="3" mask="####" maxLength="4" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="true" grid="1" type="INLINE_GROUP_HORIZONTAL">
+                        <Field id="120007" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="1" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="6" type="INLINE_GROUP_HORIZONTAL" wId="FG3_G1_I1_IGH3">
+                        <Field id="0A0001D003A" label="Soron kívüli teljesítés jelölése" labelGrid="5" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="adatszolg_soron_kivul" webLength="1" wId="FG3_G1_I1_IGH3_F1" calculated="false" default="false" irids="9" metaType="4"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG3_G2">
+                <Layout type="INLINE" wId="FG3_G2_I1">
+                    <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG3_G2_I1_IGH1">
+                        <Field id="0A0001D002A" label="Jellege" labelGrid="1" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="adatszolg_jellege" webLength="2" wId="FG3_G2_I1_IGH1_F1" calculated="false" default="false" dynList="false" irids="1" maxLength="1" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="true" grid="1" type="INLINE_GROUP_HORIZONTAL">
+                        <Field id="120008" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="1" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG3_G2_I1_IGH3">
+                        <Field id="0A0001C002A" label="Hibásnak minősített adatszolgáltatás vonalkódja" labelGrid="5" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="vonalkod" webLength="2" wId="FG3_G2_I1_IGH3_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG3_G3">
+                <Layout type="INLINE" wId="FG3_G3_I1">
+                    <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG3_G3_I1_IGH1">
+                        <Field id="0A0001D00500A" label="Típusa" labelGrid="1" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="adatszolg_tipusa" webLength="2" wId="FG3_G3_I1_IGH1_F1" calculated="false" default="false" dynList="false" help="K108A_D_35793.html" irids="3" maxLength="1" metaType="2" validation="true" valuesListIndex="2"/>
+                    </Layout>
+                    <Layout fixGrid="true" grid="1" type="INLINE_GROUP_HORIZONTAL">
+                        <Field id="120013" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="1" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG3_G3_I1_IGH3">
+                        <Field id="0A0001D004A" label="Az érintett magánszemélyek száma" labelGrid="5" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="maganszemelyek_szama" webLength="1" wId="FG3_G3_I1_IGH3_F1" calculated="true" default="false" irids="3" mask="#######" maxLength="7" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <InputRule irid="1" irule="[A-Z]"/>
+        <InputRule irid="2" irule="[0-9,.]"/>
+        <InputRule irid="3" irule="[0-9]"/>
+        <InputRule irid="4" irule="[0-9+\-,.]"/>
+        <InputRule irid="5" irule="[A-Z0-9]"/>
+        <InputRule irid="6" irule="[A-ZÁÉÍÓÖŐÚÜŰ]"/>
+        <InputRule irid="7" irule="[^0-9]"/>
+        <InputRule irid="8" irule="[\x20-\uFFFF]"/>
+        <InputRule irid="9" irule="[ X]"/>
+        <InputRule irid="10" irule="[0-9+-]"/>
+        <Menu>
+            <MenuItem id="ROOT_MENUITEM" leaf="false" name="Mezők hozzáadása" pos="0" wizard="false">
+                <MenuItem help="K108A_M_120001.html" id="120001" leaf="true" name="Azonosító adatok" parentId="ROOT_MENUITEM" pos="1" type="CSEMPE" wizard="false">
+                    <FieldGroupId>120002</FieldGroupId>
+                    <FieldGroupId>120005</FieldGroupId>
+                    <FieldGroupId>120006</FieldGroupId>
+                </MenuItem>
+            </MenuItem>
+            <TileMenus>
+                <TileMenuItem id="120001"/>
+            </TileMenus>
+        </Menu>
+        <Message id="1" msgLevel="fatalerror">
+            <CalcId>101000</CalcId>
+            <Msg>Ugyanazon magánszemélyre csak egy részbizonylat tölthető ki. (Hibakód=&lt;M043&gt;)</Msg>
+        </Message>
+        <Message id="2" msgLevel="fatalerror">
+            <CalcId>101001</CalcId>
+            <Msg>A számított mezők kezelése ki van kapcsolva. Kérjük, hogy a képernyő bal oldalán található "Kitöltő beállításai" menüpontban kattintsa be, hogy a program kezelje a számított mezőket. (Hibakód=&lt;M044&gt;)</Msg>
+        </Message>
+        <Message id="3" msgLevel="error">
+            <CalcId>101002</CalcId>
+            <Msg>A főbizonylathoz legalább egy magánszemélyre vonatkozó részbizonylat kitöltése kötelező! (Hibakód=&lt;M027&gt;)</Msg>
+        </Message>
+        <Message id="4" msgLevel="error">
+            <CalcId>101003</CalcId>
+            <CalcId>101004</CalcId>
+            <Msg>Ha valamelyik részbizonylaton bejelölte, hogy az adatszolgáltatás helyesbítésnek minősül, akkor a főbizonylaton és a többi részbizonylaton is jelölnie kell. (Hibakód=&lt;M021&gt;)</Msg>
+        </Message>
+        <Message id="5" msgLevel="error">
+            <CalcId>101005</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
+        </Message>
+        <Message id="6" msgLevel="fatalerror">
+            <CalcId>13</CalcId>
+            <Msg>Az adószám kötelezően kitöltendő! (Hibakód=&lt;M001&gt;)</Msg>
+        </Message>
+        <Message id="7" msgLevel="error">
+            <CalcId>14</CalcId>
+            <Msg>Az Ön által feltüntetett adószám hibás. / Csoportos áfa (áfa kód = 5), illetve csoportos társasági adó alanyok (áfa kód=6) ezt a bizonylatot nem nyújthatják be. (Hibakód=&lt;878787/a003&gt;)</Msg>
+        </Message>
+        <Message id="8" msgLevel="error">
+            <CalcId>17</CalcId>
+            <CalcId>18</CalcId>
+            <Msg>Az adatszolgáltató adószáma és a jogelőd adószáma nem lehet azonos. (Hibakód=&lt;M016&gt;)</Msg>
+        </Message>
+        <Message id="9" msgLevel="error">
+            <CalcId>11</CalcId>
+            <Msg>A hibásnak minősített adatszolgáltatás vonalkódja helytelen. (Hibakód=&lt;M009&gt;)</Msg>
+        </Message>
+        <Message id="10" msgLevel="warning">
+            <CalcId>12</CalcId>
+            <Msg>A hibásnak minősített adatszolgáltatás vonalkódját abban az esetben kell kitölteni, ha felhívást kapott a NAV-tól az adatszolgáltatás javítására! (Hibakód=&lt;M012&gt;)</Msg>
+        </Message>
+        <Message id="11" msgLevel="error">
+            <CalcId>15</CalcId>
+            <Msg>Csak akkor tölthető ki a jogelőd adószáma, ha az adatszolgálató adószámát is megadja. (Hibakód=&lt;M010&gt;)</Msg>
+        </Message>
+        <Message id="12" msgLevel="error">
+            <CalcId>16</CalcId>
+            <Msg>Az Ön által feltüntetett adószám hibás. / Csoportos áfa (áfa kód = 5), illetve csoportos társasági adó alanyok (áfa kód=6) ezt a bizonylatot nem nyújthatják be.  (Hibakód=&lt;878816/q002&gt;)</Msg>
+        </Message>
+        <Message id="13" msgLevel="error">
+            <CalcId>19</CalcId>
+            <CalcId>21</CalcId>
+            <CalcId>22</CalcId>
+            <Msg>A beírt adat nem kezdődhet szóközzel. (Hibakód=&lt;M032&gt;)</Msg>
+        </Message>
+        <Message id="14" msgLevel="error">
+            <CalcId>20</CalcId>
+            <Msg>Az adatszolgáltató neve kötelezően kitöltendő! (Hibakód=&lt;M013&gt;)</Msg>
+        </Message>
+        <Message id="15" msgLevel="warning">
+            <CalcId>51</CalcId>
+            <CalcId>52</CalcId>
+            <Msg>Kérjük, töltse ki az ügyintéző nevét és telefonszámát! (Hibakód=&lt;M011&gt;)</Msg>
+        </Message>
+        <Message id="16" msgLevel="warning">
+            <CalcId>54</CalcId>
+            <CalcId>55</CalcId>
+            <Msg>Kérjük, adja meg az ügyintéző nevét és elérhetőségét! (Hibakód=&lt;M031&gt;)</Msg>
+        </Message>
+        <Message id="17" msgLevel="error">
+            <CalcId>73</CalcId>
+            <CalcId>74</CalcId>
+            <Msg>Az adatszolgáltatás évét kötelező kitölteni. A legkorábbi beírható dátum 2021. Az adatszolgáltatás éve nem lehet későbbi a benyújtás időpontját megelőző évnél (kivéve soronkívüli adatszolgáltatás esetén). Ha 2021-től korábbi évre kíván adatszolgáltatást teljesíteni, használja az évszámos nyomtatványokat, pl. 20K108. (Hibakód=&lt;M030&gt;)</Msg>
+        </Message>
+        <Message id="18" msgLevel="error">
+            <CalcId>67</CalcId>
+            <Msg>Ha helyesbítő adatszolgáltatást nyújt be (a Főbizonylaton az adatszolgáltatás jellegénél helyesbítést jelölt), akkor mindegyik részbizonylaton jelölnie kell, hogy az adatszolgáltatás helyesbítésnek minősül. (Hibakód=&lt;M007&gt;)</Msg>
+        </Message>
+        <Message id="19" msgLevel="error">
+            <CalcId>68</CalcId>
+            <Msg>Az adatszolgáltatás éve kötelezően kitöltendő. Soronkívüli adatszolgáltatás esetén a benyújtás évét kell beírni. (Hibakód=&lt;M033&gt;)</Msg>
+        </Message>
+        <Message id="20" msgLevel="warning">
+            <CalcId>56</CalcId>
+            <Msg>A soronkívüliség csak akkor jelölhető, ha az adatszolgáltatás évéhez az idei (jelenlegi) évet tünteti fel! (Hibakód=&lt;M029&gt;)</Msg>
+        </Message>
+        <Message id="21" msgLevel="error">
+            <CalcId>75</CalcId>
+            <Msg>Kérjük, töltse ki az adatszolgáltatás típusát! Értéke 1, vagy 2, vagy 3. 1 - MRP szervezet adatszolgáltatása 2 - KMRP szervezet adatszolgáltatása 3 - KMRP keretében létesített vagyonkezelő alapítvány adatszolgáltatása (Hibakód=&lt;M045&gt;)</Msg>
+        </Message>
+        <Message id="22" msgLevel="error">
+            <CalcId>76</CalcId>
+            <Msg>Ha a 2021-es vagy 2022-es évre kíván adatszolgáltatást teljesíteni, az adatszolgáltatás típusa mezőt hagyja üresen! (Hibakód=&lt;M046&gt;)</Msg>
+        </Message>
+        <Message id="23" msgLevel="error">
+            <CalcId>57</CalcId>
+            <Msg>Az érintett magánszemélyek száma megegyezik a kitöltött részbizonylatok számával. (Hibakód=&lt;M008&gt;)</Msg>
+        </Message>
+        <Message id="24" msgLevel="error">
+            <CalcId>80</CalcId>
+            <Msg>Futtassa a számított mezők újraszámítását! (Hibakód=&lt;1043704/w010&gt;)</Msg>
+        </Message>
+        <SearchFieldGroupId>120002</SearchFieldGroupId>
+        <SearchFieldGroupId>120005</SearchFieldGroupId>
+        <SearchFieldGroupId>120006</SearchFieldGroupId>
+        <ValuesList id="17636734" index="1">
+            <List>H=Helyesbítés</List>
+            <Value>H</Value>
+        </ValuesList>
+        <ValuesList id="576867187" index="2">
+            <List>1=MRP szervezet adatszolgáltatása</List>
+            <List>2=KMRP szervezet adatszolgáltatása</List>
+            <List>3=KMRP keretében létesített vagyonkezelő alapítvány adatszolgáltatása</List>
+            <Value>1</Value>
+            <Value>2</Value>
+            <Value>3</Value>
+        </ValuesList>
+    </Form>
+    <Form id="K108M" name="K108M" webDefaultLength="4" webInfo="Adatszolgáltatás az MRP (Munkavállalói Résztulajdonosi Program) szervezet résztvevőjének a tagi részesedés bevonása következtében átadott részvényekről, illetve a KMRP (Különleges Munkavállalói Résztulajdonosi Program) szervezet résztvevőjének, KMRP keretében létesített vagyonkezelő alapítvány kedvezményezettjének átadott értékpapírokról" webName="K108M">
+        <Assistants>
+            <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
+            <TileAssistants/>
+        </Assistants>
+        <Attachements>
+            <ATCSIZES size="0MB" sum_size="0MB" rsize="2147483647" rsum_size="2147483647"/>
+        </Attachements>
+        <DynGroup chainId="120008">
+            <ButtonText name="add" value="900000"/>
+            <ButtonText name="remove" value="900001"/>
+            <ButtonText name="first" value="900002"/>
+            <ButtonText name="next" value="900003"/>
+            <ButtonText name="prev" value="900004"/>
+            <ButtonText name="last" value="900005"/>
+            <ButtonText name="n_element" value="900006"/>
+            <SimpleView defaultView="LIST">
+                <SimpleViewItem grid="2" hdText="900007">
+                    <fid>0CXXXXC50001A</fid>
+                </SimpleViewItem>
+                <SimpleViewItem grid="2" hdText="900008">
+                    <fid>0CXXXXC50000A</fid>
+                </SimpleViewItem>
+                <SimpleViewItem grid="2" hdText="900009">
+                    <fid>0CXXXXC50002A</fid>
+                </SimpleViewItem>
+            </SimpleView>
+        </DynGroup>
+        <DynGroup chainId="120011">
+            <ButtonText name="add" value="900010"/>
+            <ButtonText name="remove" value="900011"/>
+            <ButtonText name="first" value="900012"/>
+            <ButtonText name="next" value="900013"/>
+            <ButtonText name="prev" value="900014"/>
+            <ButtonText name="last" value="900015"/>
+            <ButtonText name="n_element" value="900016"/>
+            <SimpleView defaultView="LIST">
+                <SimpleViewItem grid="2" hdText="900017">
+                    <fid>0DXXXXC50007A</fid>
+                </SimpleViewItem>
+                <SimpleViewItem grid="2" hdText="900018">
+                    <fid>0DXXXXC50006A</fid>
+                </SimpleViewItem>
+                <SimpleViewItem grid="2" hdText="900019">
+                    <fid>0DXXXXC50008A</fid>
+                </SimpleViewItem>
+            </SimpleView>
+        </DynGroup>
+        <DynamicStructure id="120012" maxCount="99">
+            <PartIndex fgId="120012" index="0"/>
+        </DynamicStructure>
+        <DynamicStructure id="120009" maxCount="99">
+            <PartIndex fgId="120009" index="0"/>
+        </DynamicStructure>
+        <FieldGroup defaultGroup="true" index="0" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" webHelp="K108M_G_120002.html" fgroupType="NORMAL" id="120002" name="Magánszemély adatai" wId="FG1">
+            <Fid>0A0001C003A</Fid>
+            <Fid>0A0001C004A</Fid>
+            <Fid>0A0001C005A</Fid>
+            <Fid>0A0001C006A</Fid>
+            <Fid>0A0001C001A</Fid>
+            <Fid>0A0001C002A</Fid>
+            <Layout grid="2" longLabel="false" type="VERTICAL" wId="FG1_V1">
+                <Field id="0A0001C003A" label="Adóazonosító jele" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adoazonosito_jel" webLength="2" wId="FG1_V1_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="1"/>
+            </Layout>
+            <Layout type="GROUP" wId="FG1_G2">
+                <Layout type="INLINE" wId="FG1_G2_I1">
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG1_G2_I1_IG1">
+                        <Field id="0A0001C004A" label="Titulusa" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="Titulus" webLength="2" wId="FG1_G2_I1_IG1_F1" calculated="false" default="false" dynList="false" irids="8" matrixDelimiter="=" matrixFieldColNum="1" matrixFieldList="1,2" matrixId="egyseges_titulus" maxLength="20" metaType="1" validation="false"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG1_G2_I1_IG2">
+                        <Field id="0A0001C005A" label="Családi neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="vnev" webLength="5" wId="FG1_G2_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG1_G2_I1_IG3">
+                        <Field id="0A0001C006A" label="Utóneve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="knev" webLength="5" wId="FG1_G2_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="1" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="K108M_G_120005.html" fgroupType="NORMAL" id="120005" name="Adatszolgáltatás jellege" wId="FG2">
+            <Fid>0A0001D001A</Fid>
+            <Fid>0A0001D002A</Fid>
+            <Layout type="HORIZONTAL" wId="FG2_H1">
+                <Field id="0A0001D001A" label="Jelölje &quot;H&quot; betűvel, ha az adatszolgáltatása adózói javításnak (helyesbítésnek) minősül!" labelGrid="9" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="helyesbites" webLength="1" wId="FG2_H1_F1" calculated="false" default="false" dynList="false" irids="1" maxLength="1" metaType="1" validation="true" valuesListIndex="3"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG2_H2">
+                <Field id="0A0001D002A" label="Jelölje &quot;T&quot; betűvel, ha a magánszeméllyel kapcsolatosan adatszolgáltatási kötelezettség nem terhelte!" labelGrid="9" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="torles" webLength="1" wId="FG2_H2_F1" calculated="false" default="false" dynList="false" irids="1" maxLength="1" metaType="1" validation="true" valuesListIndex="4"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="2" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="NORMAL" id="120015" name="MRP szervezet adatszolgáltatásának adatai" wId="FG3">
+            <Fid>0A0001E0001BA</Fid>
+            <Fid>0A0001E0002BA</Fid>
+            <Fid>0A0001E0003BA</Fid>
+            <Layout type="HORIZONTAL" wId="FG3_H1">
+                <Field id="0A0001E0001BA" label="A részvények résztvevőnek történő átadásának időpontja" labelGrid="10" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="DATE" vid="A1" webLength="2" wId="FG3_H1_F1" calculated="false" default="false" irids="3" mask="####-##-##" maxLength="8" metaType="2"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG3_H2">
+                <Field id="0A0001E0002BA" label="A résztvevőnek átadott részvények együttes szokásos piaci értéke az átadás napján (forintban)" labelGrid="10" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="A2" webLength="2" wId="FG3_H2_F1" calculated="false" default="false" irids="3" maxLength="11" metaType="2"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG3_H3">
+                <Field id="0A0001E0003BA" label="A részvények ellenértékének a résztvevő által már megfizetett összege (forintban)" labelGrid="10" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="A3" webLength="2" wId="FG3_H3_F1" calculated="false" default="false" irids="3" maxLength="11" metaType="2"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="4" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="NORMAL" id="120016" name="KMRP szervezet vagy KMRP keretében létesített vagyonkezelő alapítvány adatszolgáltatásának adatai" wId="FG4">
+            <Fid>0A0001F50004A</Fid>
+            <Fid>0A0001F50003A</Fid>
+            <Fid>0A0001F50005A</Fid>
+            <Layout type="HORIZONTAL" wId="FG4_H1">
+                <Field id="0A0001F50004A" label="A KMRP szervezet résztvevőjének/a KMRP keretében létesített vagyonkezelő alapítvány kedvezményezettjének történő értékpapír átadás időpontja" labelGrid="10" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="DATE" vid="A4" webLength="2" wId="FG4_H1_F1" calculated="false" default="false" irids="3" mask="####-##-##" maxLength="8" metaType="2"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG4_H2">
+                <Field id="0A0001F50003A" label="A résztvevőnek/kedvezményezettnek átadott értékpapírok együttes szokásos piaci értéke az átadás napján (forintban)" labelGrid="10" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="A5" webLength="2" wId="FG4_H2_F1" calculated="false" default="false" irids="3" maxLength="11" metaType="2"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG4_H3">
+                <Field id="0A0001F50005A" label="Az értékpapírok megszerzése érdekében a résztvevő által teljesített vagyoni hozzájárulás összege (forintban)" labelGrid="10" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="A6" webLength="2" wId="FG4_H3_F1" calculated="false" default="false" irids="3" maxLength="11" metaType="2"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120008" chainView="VERTICAL" defaultGroup="false" index="3" maxCount="99" nextId="120009" toggleSwitch="false" type="DYNAMIC" webHelp="K108M_G_120009.html" fgroupType="NORMAL" id="120009" name="MRP szervezet adatszolgáltatásának adatai" wId="FG5">
+            <Fid>0CXXXXC50001A</Fid>
+            <Fid>0CXXXXC50000A</Fid>
+            <Fid>0CXXXXC50002A</Fid>
+            <EnabledView>VERTICAL</EnabledView>
+            <Layout type="HORIZONTAL" wId="FG5_H1">
+                <Field id="0CXXXXC50001A" label="A részvények résztvevőnek történő átadásának időpontja" labelGrid="8" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[01]B1" webLength="2" wId="FG5_H1_F1" calculated="false" default="false" irids="3" mask="####-##-##" maxLength="8" metaType="2"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG5_H2">
+                <Field id="0CXXXXC50000A" label="A résztvevőnek átadott részvények együttes szokásos piaci értéke az átadás napján (forintban)" labelGrid="8" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]B2" webLength="2" wId="FG5_H2_F1" calculated="false" default="false" irids="3" maxLength="11" metaType="2"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG5_H3">
+                <Field id="0CXXXXC50002A" label="A részvények ellenértékének a résztvevő által már megfizetett összege (forintban)" labelGrid="8" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]B3" webLength="2" wId="FG5_H3_F1" calculated="false" default="false" irids="3" maxLength="11" metaType="2"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120011" chainView="VERTICAL" defaultGroup="false" index="5" maxCount="99" nextId="120012" toggleSwitch="false" type="DYNAMIC" webHelp="K108M_G_120012.html" fgroupType="NORMAL" id="120012" name="KMRP szervezet vagy KMRP keretében létesített vagyonkezelő alapítvány adatszolgáltatásának adatai" wId="FG6">
+            <Fid>0DXXXXC50007A</Fid>
+            <Fid>0DXXXXC50006A</Fid>
+            <Fid>0DXXXXC50008A</Fid>
+            <EnabledView>VERTICAL</EnabledView>
+            <Layout type="HORIZONTAL" wId="FG6_H1">
+                <Field id="0DXXXXC50007A" label="A KMRP szervezet résztvevőjének/a KMRP keretében létesített vagyonkezelő alapítvány kedvezményezettjének történő értékpapír átadás időpontja" labelGrid="10" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[02]B1" webLength="2" wId="FG6_H1_F1" calculated="false" default="false" irids="3" mask="####-##-##" maxLength="8" metaType="2"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG6_H2">
+                <Field id="0DXXXXC50006A" label="A résztvevőnek/kedvezményezettnek átadott értékpapírok együttes szokásos piaci értéke az átadás napján (forintban)" labelGrid="10" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]B2" webLength="2" wId="FG6_H2_F1" calculated="false" default="false" irids="3" maxLength="11" metaType="2"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG6_H3">
+                <Field id="0DXXXXC50008A" label="Az értékpapírok megszerzése érdekében a résztvevő által teljesített vagyoni hozzájárulás összege (forintban)" labelGrid="10" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]B3" webLength="2" wId="FG6_H3_F1" calculated="false" default="false" irids="3" maxLength="11" metaType="2"/>
+            </Layout>
+        </FieldGroup>
+        <InputRule irid="1" irule="[A-Z]"/>
+        <InputRule irid="2" irule="[0-9,.]"/>
+        <InputRule irid="3" irule="[0-9]"/>
+        <InputRule irid="4" irule="[0-9+\-,.]"/>
+        <InputRule irid="5" irule="[A-Z0-9]"/>
+        <InputRule irid="6" irule="[A-ZÁÉÍÓÖŐÚÜŰ]"/>
+        <InputRule irid="7" irule="[^0-9]"/>
+        <InputRule irid="8" irule="[\x20-\uFFFF]"/>
+        <InputRule irid="9" irule="[ X]"/>
+        <InputRule irid="10" irule="[0-9+-]"/>
+        <Languages>
+            <LanguageCode>HU</LanguageCode>
+            <Language default="true" value="HU">
+                <Text id="900000" value="Új részvény hozzáadása"/>
+                <Text id="900001" value="Részvény törlése"/>
+                <Text id="900002" value="Első részvény"/>
+                <Text id="900003" value="Következő részvény"/>
+                <Text id="900004" value="Előző részvény"/>
+                <Text id="900005" value="Utolsó részvény"/>
+                <Text id="900006" value=". részvény"/>
+                <Text id="900007" value="A részvények átadásának időpontja"/>
+                <Text id="900008" value="A részvények piaci értéke az átadás napján (forintban)"/>
+                <Text id="900009" value="A részvények ellenértékének a résztvevő által már megfizetett összege (forintban)"/>
+                <Text id="900010" value="Új értékpapír hozzáadása"/>
+                <Text id="900011" value="Értékpapír törlése"/>
+                <Text id="900012" value="Első értékpapír"/>
+                <Text id="900013" value="Következő értékpapír"/>
+                <Text id="900014" value="Előző értékpapír"/>
+                <Text id="900015" value="Utolsó értékpapír"/>
+                <Text id="900016" value=". értékpapír"/>
+                <Text id="900017" value="Az értékpapír átadás időpontja"/>
+                <Text id="900018" value="Az értékpapírok piaci értéke az átadás napján (forintban)"/>
+                <Text id="900019" value="A vagyoni hozzájárulás összege (forintban)"/>
+            </Language>
+        </Languages>
+        <Matrix name="egyseges_titulus">
+            <Value>Dr.=Doktor</Value>
+            <Value>Dr.Dr.=Doktor Doktor</Value>
+            <Value>Id.=Idősb</Value>
+            <Value>Id.Dr.=Idősb. Doktor</Value>
+            <Value>Ifj.=Ifjabb</Value>
+            <Value>Ifj.Dr.=Ifjabb Doktor</Value>
+            <Value>Özv.=Özvegy</Value>
+            <Value>Özv.Dr.=Özvegy Doktor</Value>
+            <Value>Prof.=Professzor</Value>
+            <Value>Dr.Pr.=Doktor Professzor</Value>
+            <Value>Pr.Dr.=Professzor Doktor</Value>
+            <Value>Dr.Habil.=Habilitált Doktor</Value>
+        </Matrix>
+        <Menu>
+            <MenuItem id="ROOT_MENUITEM" leaf="false" name="Mezők hozzáadása" pos="0" wizard="false">
+                <MenuItem help="K108M_M_120001.html" id="120001" leaf="true" name="Magánszemélyenkénti összesítő" parentId="ROOT_MENUITEM" pos="1" wizard="false">
+                    <FieldGroupId>120002</FieldGroupId>
+                    <FieldGroupId>120005</FieldGroupId>
+                    <FieldGroupId>120015</FieldGroupId>
+                    <FieldGroupId>120009</FieldGroupId>
+                    <FieldGroupId>120016</FieldGroupId>
+                    <FieldGroupId>120012</FieldGroupId>
+                </MenuItem>
+            </MenuItem>
+            <TileMenus>
+                <TileMenuItem id="120001"/>
+            </TileMenus>
+        </Menu>
+        <Message id="1" msgLevel="warning">
+            <CalcId>279</CalcId>
+            <CalcId>207</CalcId>
+            <CalcId>207</CalcId>
+            <CalcId>207</CalcId>
+            <Msg>Új részvény hozzáadása előtt ki kell töltenie annak a részvénynek az adatait, amelynek a rögzítését elkezdte! (Hibakód=&lt;M116&gt;)</Msg>
+        </Message>
+        <Message id="2" msgLevel="warning">
+            <CalcId>280</CalcId>
+            <CalcId>276</CalcId>
+            <CalcId>287</CalcId>
+            <CalcId>276</CalcId>
+            <CalcId>276</CalcId>
+            <Msg>Új értékpapír hozzáadása előtt ki kell töltenie annak a részvénynek az adatait, amelynek a rögzítését elkezdte! (Hibakód=&lt;M129&gt;)</Msg>
+        </Message>
+        <Message id="3" msgLevel="fatalerror">
+            <CalcId>101006</CalcId>
+            <CalcId>101007</CalcId>
+            <Msg>Ugyanazon magánszemélyről benyújtott adatszolgáltatás esetén az MRP szervezet adatszolgáltatásának adatai és a KMRP szervezet vagy KMRP keretében létesített vagyonkezelő alapítvány adatszolgáltatának adatai közül csak az egyik tölthető ki. (Hibakód=&lt;M148&gt;)</Msg>
+        </Message>
+        <Message id="4" msgLevel="error">
+            <CalcId>101008</CalcId>
+            <CalcId>101009</CalcId>
+            <Msg>[Nyomtatvány] [KM] Az A lapon és a magánszemélyenkénti összesítő lapon (M) az adatszolgáltató adószámának és nevének meg kell egyeznie. Eltérés esetén fel kell venni a kapcsolatot az adatszolgáltatás benyújtójával, hogy az adatszolgáltatást az A lapon vagy az M lapon feltüntetett adatszolgáltatóra akarta-e benyújtani. (Hibakód=&lt;1094949/M100&gt;)</Msg>
+        </Message>
+        <Message id="5" msgLevel="error">
+            <CalcId>101010</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
+        </Message>
+        <Message id="6" msgLevel="warning">
+            <CalcId>203</CalcId>
+            <Msg>[KM] K108M-01 lap csak abban az esetben nyitható, ha a K108M lap (C) blokkja ki van töltve.  (Hibakód=&lt;1048881/M121(Hibakód=&lt;m006&gt;)</Msg>
+        </Message>
+        <Message id="7" msgLevel="warning">
+            <CalcId>254</CalcId>
+            <CalcId>253</CalcId>
+            <Msg>[KM] A K108M-01 és K108M-02 lapok közül csak az egyik tölthető ki. (Hibakód=&lt;991356/M136(Hibakód=&lt;m006&gt;)</Msg>
+        </Message>
+        <Message id="8" msgLevel="warning">
+            <CalcId>250</CalcId>
+            <Msg>[KM] K108M-02 lap csak abban az esetben nyitható, ha a K108M lap (D) blokkja ki van töltve.  (Hibakód=&lt;1048882/M134(Hibakód=&lt;m006&gt;)</Msg>
+        </Message>
+        <Message id="9" msgLevel="error">
+            <CalcId>174</CalcId>
+            <CalcId>175</CalcId>
+            <Msg>[KM] Az A lapon és az M lapokon lapokon az adatszolgáltató adószámának és nevének meg kell egyeznie. (Hibakód=&lt;1094948/M101&gt;)</Msg>
+        </Message>
+        <Message id="10" msgLevel="error">
+            <CalcId>186</CalcId>
+            <CalcId>177</CalcId>
+            <CalcId>179</CalcId>
+            <Msg>A beírt adatok nem kezdődhetnek szóközzel! (Hibakód=&lt;M111&gt;)</Msg>
+        </Message>
+        <Message id="11" msgLevel="fatalerror">
+            <CalcId>181</CalcId>
+            <Msg>A magánszemély adóazonosító jelét kötelező kitölteni. (Hibakód=&lt;M102&gt;)</Msg>
+        </Message>
+        <Message id="12" msgLevel="error">
+            <CalcId>182</CalcId>
+            <Msg>[KM] Hibás a magánszemély adóazonosító jele! (Hibakód=&lt;893431/M109&gt;)</Msg>
+        </Message>
+        <Message id="13" msgLevel="error">
+            <CalcId>199</CalcId>
+            <Msg>Az Ön által feltüntetett adóazonosító jel hibás. (Hibakód=&lt;879148/b002&gt;)</Msg>
+        </Message>
+        <Message id="14" msgLevel="fatalerror">
+            <CalcId>178</CalcId>
+            <CalcId>180</CalcId>
+            <Msg>A magánszemély családi és utóneve kötelezően kitöltendő! (Hibakód=&lt;M110&gt;)</Msg>
+        </Message>
+        <Message id="15" msgLevel="error">
+            <CalcId>193</CalcId>
+            <Msg>Ha T betűvel (törléssel) jelölte, hogy a magánszeméllyel kapcsolatosan nem terhelte adatszolgáltatási kötelezettség, akkor az adatszolgáltatás adatait nem kell kitölteni! (Hibakód=&lt;M104&gt;)</Msg>
+        </Message>
+        <Message id="16" msgLevel="error">
+            <CalcId>198</CalcId>
+            <Msg>Ha T betűvel (törléssel) jelölte, hogy a magánszeméllyel kapcsolatosan nem terhelte adatszolgáltatási kötelezettség, akkor a helyesbítést is jelölni kell H-val! (Hibakód=&lt;M103&gt;)</Msg>
+        </Message>
+        <Message id="17" msgLevel="error">
+            <CalcId>191</CalcId>
+            <Msg>A részvények résztvevőnek történő átadásának időpontja évszámának meg kell egyeznie az adatszolgáltatás évével. (Hibakód=&lt;M113&gt;)</Msg>
+        </Message>
+        <Message id="18" msgLevel="warning">
+            <CalcId>197</CalcId>
+            <Msg>A résztvevőnek átadott részvények együttes szokásos piaci értékét az átadás napján forintban kell feltüntetni. Kérjük, ellenőrizze a beírt adatok helyességét! (Hibakód=&lt;M107&gt;)</Msg>
+        </Message>
+        <Message id="19" msgLevel="error">
+            <CalcId>283</CalcId>
+            <CalcId>227</CalcId>
+            <CalcId>227</CalcId>
+            <CalcId>227</CalcId>
+            <Msg>Ha a magánszeméllyel kapcsolatosan adatszolgáltatási kötelezettség nem terhelte, akkor az MRP szervezet adatszolgáltatásának adatai nem tölthetők ki. (Hibakód=&lt;M115&gt;)</Msg>
+        </Message>
+        <Message id="20" msgLevel="error">
+            <CalcId>224</CalcId>
+            <Msg>MRP szervezet adatszolgáltatása esetén az MRP szervezet adatszolgáltatásának adatai mezőcsoportot kötelező kitölteni. (Hibakód=&lt;M105&gt;)</Msg>
+        </Message>
+        <Message id="21" msgLevel="error">
+            <CalcId>282</CalcId>
+            <Msg>MRP szervezet adatszolgáltatása esetén az MRP szervezet adatszolgáltatásának adatai mezőcsoportot kötelező kitölteni. (Hibakód=&lt;M139&gt;)</Msg>
+        </Message>
+        <Message id="22" msgLevel="error">
+            <CalcId>225</CalcId>
+            <Msg>Az MRP szervezet adatszolgáltatásának adatait kötelező kitölteni! (Hibakód=&lt;M106&gt;)</Msg>
+        </Message>
+        <Message id="23" msgLevel="error">
+            <CalcId>229</CalcId>
+            <Msg>Ha az adatszolgáltatás típusánál KMRP szervezet vagy KMRP keretében létesített vagyonkezelő alapítvány adatszolgáltatását jelölte, akkor az MRP szervezet adatszolgáltatásának adatait nem lehet kitölteni. (Hibakód=&lt;M125&gt;)</Msg>
+        </Message>
+        <Message id="24" msgLevel="error">
+            <CalcId>260</CalcId>
+            <Msg>A résztvevőnek átadott részvények együttes szokásos piaci értékéhez és a részvények ellenértékének a résztvevő által már megfizetett összegéhez nullát vagy attól nagyobb összeget kell beírni. (Hibakód=&lt;M112&gt;)</Msg>
+        </Message>
+        <Message id="25" msgLevel="warning">
+            <CalcId>230</CalcId>
+            <Msg>A résztvevőnek/kedvezményezettnek átadott értékpapírok együttes szokásos piaci értékét az átadás napján forintban kell feltüntetni. Kérjük, ellenőrizze a beírt adatok helyességét! (Hibakód=&lt;M126&gt;)</Msg>
+        </Message>
+        <Message id="26" msgLevel="error">
+            <CalcId>222</CalcId>
+            <Msg>A KMRP szervezet résztvevőjének/a KMRP keretében létesített vagyonkezelő alapítvány kedvezményezettjének történő értékpapír átadás időpontja évszámának meg kell egyeznie az adatszolgáltatás évével. (Hibakód=&lt;M114&gt;)</Msg>
+        </Message>
+        <Message id="27" msgLevel="fatalerror">
+            <CalcId>252</CalcId>
+            <Msg>Ugyanazon magánszemélyről benyújtott adatszolgáltatás esetén az MRP szervezet adatszolgáltatásának adatai és a KMRP szervezet vagy KMRP keretében létesített vagyonkezelő alapítvány adatszolgáltatának adatai közül csak az egyik tölthető ki. (Hibakód=&lt;M137&gt;)</Msg>
+        </Message>
+        <Message id="28" msgLevel="error">
+            <CalcId>226</CalcId>
+            <Msg>[KM] A (D) blokk kitöltése kötelező.  (Hibakód=&lt;1048880/M108&gt;)</Msg>
+        </Message>
+        <Message id="29" msgLevel="error">
+            <CalcId>281</CalcId>
+            <Msg>A KMRP szervezet vagy KMRP keretében létesített vagyonkezelő alapítvány adatszolgáltatásának adatait kötelező kitölteni!  (Hibakód=&lt;M142&gt;)</Msg>
+        </Message>
+        <Message id="30" msgLevel="error">
+            <CalcId>284</CalcId>
+            <CalcId>277</CalcId>
+            <CalcId>277</CalcId>
+            <CalcId>277</CalcId>
+            <Msg>Ha a magánszeméllyel kapcsolatosan adatszolgáltatási kötelezettség nem terhelte, akkor a KMRP szervezet vagy KMRP keretében létesített vagyonkezelő alapítvány adatszolgáltatásának adatai nem tölthetők ki. (Hibakód=&lt;M128&gt;)</Msg>
+        </Message>
+        <Message id="31" msgLevel="error">
+            <CalcId>228</CalcId>
+            <Msg>Ha az adatszolgáltatás típusát üresen hagyta, vagy az MRP szervezet adatszolgáltását jelölte, akkor a KMRP szervezet vagy KMRP keretében létesített vagyonkezelő alapítvány adatszolgáltatásának adatait nem lehet kitölteni. (Hibakód=&lt;M124&gt;)</Msg>
+        </Message>
+        <Message id="32" msgLevel="error">
+            <CalcId>259</CalcId>
+            <Msg>A résztvevőnek/kedvezményezettnek átadott értékpapírok együttes szokásos piaci értékéhez és az értékpapírok megszerzése érdekében a résztvevő által teljesített vagyoni hozzáárulás összegéhez nullát vagy attól nagyobb összeget kell beírni. (Hibakód=&lt;M127&gt;)</Msg>
+        </Message>
+        <Message id="33" msgLevel="error">
+            <CalcId>269</CalcId>
+            <CalcId>269</CalcId>
+            <CalcId>269</CalcId>
+            <Msg>Az MRP szervezet adatszolgáltatásának adatait kötelező kitölteni! (Hibakód=&lt;M140&gt;)</Msg>
+        </Message>
+        <Message id="34" msgLevel="error">
+            <CalcId>272</CalcId>
+            <CalcId>272</CalcId>
+            <CalcId>272</CalcId>
+            <Msg>Ha az adatszolgáltatás típusánál KMRP szervezet vagy KMRP keretében létesített vagyonkezelő alapítvány adatszolgáltatását jelölte, akkor az MRP szervezet adatszolgáltatásának adatait nem lehet kitölteni. (Hibakód=&lt;M145&gt;)</Msg>
+        </Message>
+        <Message id="35" msgLevel="warning">
+            <CalcId>202</CalcId>
+            <Msg>A résztvevőnek átadott részvények együttes szokásos piaci értékét az átadás napján forintban kell feltüntetni. Kérjük, ellenőrizze a beírt adatok helyességét! (Hibakód=&lt;M117&gt;)</Msg>
+        </Message>
+        <Message id="36" msgLevel="error">
+            <CalcId>205</CalcId>
+            <Msg>A részvények résztvevőnek történő átadásának időpontja évszámának meg kell egyeznie az adatszolgáltatás évével. (Hibakód=&lt;M119&gt;)</Msg>
+        </Message>
+        <Message id="37" msgLevel="error">
+            <CalcId>213</CalcId>
+            <Msg>Új részvény hozzáadása esetén a részvények résztvevőnek történő átadásának időpontja nem lehet korábbi, mint az előzőleg rögzített részvény átadásának időpontja. (Hibakód=&lt;M120&gt;)</Msg>
+        </Message>
+        <Message id="38" msgLevel="error">
+            <CalcId>211</CalcId>
+            <Msg>Új részvény hozzáadása esetén a részvények résztvevőnek történő átadásának időpontja nem lehet korábbi, mint az előzőleg rögzített részvény átadásának időpontja. (Hibakód=&lt;M143&gt;)</Msg>
+        </Message>
+        <Message id="39" msgLevel="warning">
+            <CalcId>210</CalcId>
+            <Msg>[KM] Kérjük, csak akkor nyisson K108M-01-es lapot, ha ugyanannak a magánszemélynek több részvényátadás is történt. (Hibakód=&lt;903749/M122&gt;)</Msg>
+        </Message>
+        <Message id="40" msgLevel="error">
+            <CalcId>261</CalcId>
+            <Msg>A résztvevőnek átadott részvények együttes szokásos piaci értékéhez és a részvények ellenértékének a résztvevő által már megfizetett összegéhez nullát vagy attól nagyobb összeget kell beírni. (Hibakód=&lt;M118&gt;)</Msg>
+        </Message>
+        <Message id="41" msgLevel="error">
+            <CalcId>266</CalcId>
+            <CalcId>266</CalcId>
+            <CalcId>266</CalcId>
+            <Msg>Ha az adatszolgáltatás típusát üresen hagyta, vagy az MRP szervezet adatszolgáltását jelölte, akkor a KMRP szervezet vagy KMRP keretében létesített vagyonkezelő alapítvány adatszolgáltatásának adatait nem lehet kitölteni.   (Hibakód=&lt;M144&gt;)</Msg>
+        </Message>
+        <Message id="42" msgLevel="warning">
+            <CalcId>244</CalcId>
+            <Msg>A résztvevőnek/kedvezményezettnek átadott értékpapírok együttes szokásos piaci értékét az átadás napján forintban kell feltüntetni. Kérjük, ellenőrizze a beírt adatok helyességét! (Hibakód=&lt;M130&gt;)</Msg>
+        </Message>
+        <Message id="43" msgLevel="error">
+            <CalcId>247</CalcId>
+            <Msg>A KMRP szervezet résztvevőjének/a KMRP keretében létesített vagyonkezelő alapítvány kedvezményezettjének történő értékpapír átadás időpontja évszámának meg kell egyeznie az adatszolgáltatás évével. (Hibakód=&lt;M132&gt;)</Msg>
+        </Message>
+        <Message id="44" msgLevel="error">
+            <CalcId>248</CalcId>
+            <Msg>Új értékpapír hozzáadása esetén a KMRP szervezet résztvevőjének/a KMRP keretében létesített vagyonkezelő alapítvány kedvezményezettjének történő értékpapír átadásának időpontja nem lehet korábbi, mint az előzőleg rögzített értékpapír átadásának időpontja. (Hibakód=&lt;M133&gt;)</Msg>
+        </Message>
+        <Message id="45" msgLevel="error">
+            <CalcId>249</CalcId>
+            <Msg>Új értékpapír hozzáadása esetén a KMRP szervezet résztvevőjének/a KMRP keretében létesített vagyonkezelő alapítvány kedvezményezettjének történő értékpapír átadásának időpontja nem lehet korábbi, mint az előzőleg rögzített értékpapír átadásának időpontja. (Hibakód=&lt;M147&gt;)</Msg>
+        </Message>
+        <Message id="46" msgLevel="warning">
+            <CalcId>251</CalcId>
+            <Msg>[KM] Kérjük, csak akkor nyisson K108M-02-es lapot, ha ugyanannak a magánszemélynek több értékpapírátadás is történt. (Hibakód=&lt;991355/M135&gt;)</Msg>
+        </Message>
+        <Message id="47" msgLevel="error">
+            <CalcId>262</CalcId>
+            <Msg>A résztvevőnek/kedvezményezettnek átadott értékpapírok együttes szokásos piaci értékéhez és az értékpapírok megszerzése érdekében a résztvevő által teljesített vagyoni hozzáárulás összegéhez nullát vagy attól nagyobb összeget kell beírni. (Hibakód=&lt;M131&gt;)</Msg>
+        </Message>
+        <Message id="48" msgLevel="error">
+            <CalcId>212</CalcId>
+            <CalcId>239</CalcId>
+            <Msg>[KM] A dinamikus lapokat folyamatos sorszámozással kell ellátni! (Hibakód=&lt;903751/M123&gt;)</Msg>
+        </Message>
+        <SearchFieldGroupId>120002</SearchFieldGroupId>
+        <SearchFieldGroupId>120005</SearchFieldGroupId>
+        <SearchFieldGroupId>120015</SearchFieldGroupId>
+        <SearchFieldGroupId>120016</SearchFieldGroupId>
+        <SearchFieldGroupId>120009</SearchFieldGroupId>
+        <SearchFieldGroupId>120012</SearchFieldGroupId>
+        <ValuesList id="2304" index="3">
+            <List>H</List>
+            <Value>H</Value>
+        </ValuesList>
+        <ValuesList id="2688" index="4">
+            <List>T</List>
+            <Value>T</Value>
+        </ValuesList>
+    </Form>
+</WebUIModel>
